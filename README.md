@@ -175,7 +175,3 @@ MIT
 **Nupur Shivani**  
 Created as a frontend development take-home assignment.
 
-##  Acknowledgments
-
-- Design inspired by modern workflow tools
-- Color scheme influenced by dark mode best practices
